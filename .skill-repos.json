@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "生成原生、可编辑的 Draw.io 图表，支持导出为嵌入源数据的 PNG、SVG 或 PDF；在用户明确确认后，还可指导或执行 Draw.io Desktop 的可信来源安装与 CLI 验证。"
+}
